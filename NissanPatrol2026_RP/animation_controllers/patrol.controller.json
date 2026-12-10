@@ -1,0 +1,86 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.patrol.state": {
+      "states": {
+        "default": {
+          "animations": ["drive_wheels"],
+          "transitions": [
+            { "door_fl_open": "q.property('patrol:door_front_left') == 1" },
+            { "door_fr_open": "q.property('patrol:door_front_right') == 1" },
+            { "door_rl_open": "q.property('patrol:door_rear_left') == 1" },
+            { "door_rr_open": "q.property('patrol:door_rear_right') == 1" },
+            { "hood_open": "q.property('patrol:hood') == 1" },
+            { "trunk_open": "q.property('patrol:trunk') == 1" }
+          ]
+        },
+        "door_fl_open": {
+          "animations": ["door_front_left_open"],
+          "transitions": [
+            { "default": "q.property('patrol:door_front_left') == 0" },
+            { "door_fl_close": "q.property('patrol:door_front_left') == 2" }
+          ]
+        },
+        "door_fl_close": {
+          "animations": ["door_front_left_close"],
+          "transitions": [{ "default": "q.property('patrol:door_front_left') == 0" }]
+        },
+        "door_fr_open": {
+          "animations": ["door_front_right_open"],
+          "transitions": [
+            { "default": "q.property('patrol:door_front_right') == 0" },
+            { "door_fr_close": "q.property('patrol:door_front_right') == 2" }
+          ]
+        },
+        "door_fr_close": {
+          "animations": ["door_front_right_close"],
+          "transitions": [{ "default": "q.property('patrol:door_front_right') == 0" }]
+        },
+        "door_rl_open": {
+          "animations": ["door_rear_left_open"],
+          "transitions": [
+            { "default": "q.property('patrol:door_rear_left') == 0" },
+            { "door_rl_close": "q.property('patrol:door_rear_left') == 2" }
+          ]
+        },
+        "door_rl_close": {
+          "animations": ["door_rear_left_close"],
+          "transitions": [{ "default": "q.property('patrol:door_rear_left') == 0" }]
+        },
+        "door_rr_open": {
+          "animations": ["door_rear_right_open"],
+          "transitions": [
+            { "default": "q.property('patrol:door_rear_right') == 0" },
+            { "door_rr_close": "q.property('patrol:door_rear_right') == 2" }
+          ]
+        },
+        "door_rr_close": {
+          "animations": ["door_rear_right_close"],
+          "transitions": [{ "default": "q.property('patrol:door_rear_right') == 0" }]
+        },
+        "hood_open": {
+          "animations": ["hood_open"],
+          "transitions": [
+            { "default": "q.property('patrol:hood') == 0" },
+            { "hood_close": "q.property('patrol:hood') == 2" }
+          ]
+        },
+        "hood_close": {
+          "animations": ["hood_close"],
+          "transitions": [{ "default": "q.property('patrol:hood') == 0" }]
+        },
+        "trunk_open": {
+          "animations": ["trunk_open"],
+          "transitions": [
+            { "default": "q.property('patrol:trunk') == 0" },
+            { "trunk_close": "q.property('patrol:trunk') == 2" }
+          ]
+        },
+        "trunk_close": {
+          "animations": ["trunk_close"],
+          "transitions": [{ "default": "q.property('patrol:trunk') == 0" }]
+        }
+      }
+    }
+  }
+}

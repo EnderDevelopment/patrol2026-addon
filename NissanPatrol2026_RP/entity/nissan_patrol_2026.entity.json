@@ -1,0 +1,43 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "patrol:nissan_patrol_2026",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/patrol_2026"
+      },
+      "geometry": {
+        "default": "geometry.patrol_body"
+      },
+      "animations": {
+        "drive_wheels": "animation.patrol.wheel_rotation",
+        "shift_up": "animation.patrol.shift_up",
+        "shift_down": "animation.patrol.shift_down",
+        "door_front_left_open": "animation.patrol.door_front_left_open",
+        "door_front_left_close": "animation.patrol.door_front_left_close",
+        "door_front_right_open": "animation.patrol.door_front_right_open",
+        "door_front_right_close": "animation.patrol.door_front_right_close",
+        "door_rear_left_open": "animation.patrol.door_rear_left_open",
+        "door_rear_left_close": "animation.patrol.door_rear_left_close",
+        "door_rear_right_open": "animation.patrol.door_rear_right_open",
+        "door_rear_right_close": "animation.patrol.door_rear_right_close",
+        "hood_open": "animation.patrol.hood_open",
+        "hood_close": "animation.patrol.hood_close",
+        "trunk_open": "animation.patrol.trunk_open",
+        "trunk_close": "animation.patrol.trunk_close",
+        "state": "controller.animation.patrol.state"
+      },
+      "scripts": {
+        "animate": ["state"]
+      },
+      "render_controllers": ["controller.render.default"],
+      "spawn_egg": {
+        "base_color": "#1b2a3a",
+        "overlay_color": "#c8ccd0"
+      }
+    }
+  }
+}

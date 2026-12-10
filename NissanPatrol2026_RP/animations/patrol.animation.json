@@ -1,0 +1,94 @@
+{
+  "format_version": "1.10.0",
+  "animations": {
+    "animation.patrol.wheel_rotation": {
+      "loop": true,
+      "bones": {
+        "wheel_fl": { "rotation": ["q.ground_speed * 8", 0, 0] },
+        "wheel_fr": { "rotation": ["q.ground_speed * 8", 0, 0] },
+        "wheel_rl": { "rotation": ["q.ground_speed * 8", 0, 0] },
+        "wheel_rr": { "rotation": ["q.ground_speed * 8", 0, 0] }
+      }
+    },
+    "animation.patrol.shift_up": {
+      "loop": false,
+      "animation_length": 0.6,
+      "bones": {
+        "shifter": {
+          "rotation": { "0.0": [0, 0, 0], "0.15": [18, 0, 0], "0.3": [18, 0, 0], "0.45": [-14, 0, 0], "0.6": [0, 0, 0] },
+          "position": { "0.0": [0, 0, 0], "0.3": [0, 0.05, 0], "0.6": [0, 0, 0] }
+        }
+      }
+    },
+    "animation.patrol.shift_down": {
+      "loop": false,
+      "animation_length": 0.6,
+      "bones": {
+        "shifter": {
+          "rotation": { "0.0": [0, 0, 0], "0.15": [-18, 0, 0], "0.3": [-18, 0, 0], "0.45": [14, 0, 0], "0.6": [0, 0, 0] },
+          "position": { "0.0": [0, 0, 0], "0.3": [0, -0.05, 0], "0.6": [0, 0, 0] }
+        }
+      }
+    },
+    "animation.patrol.door_front_left_open": {
+      "loop": false,
+      "animation_length": 0.7,
+      "bones": { "door_fl": { "rotation": { "0.0": [0, 0, 0], "0.7": [0, -70, 0] } } }
+    },
+    "animation.patrol.door_front_left_close": {
+      "loop": false,
+      "animation_length": 0.7,
+      "bones": { "door_fl": { "rotation": { "0.0": [0, -70, 0], "0.7": [0, 0, 0] } } }
+    },
+    "animation.patrol.door_front_right_open": {
+      "loop": false,
+      "animation_length": 0.7,
+      "bones": { "door_fr": { "rotation": { "0.0": [0, 0, 0], "0.7": [0, 70, 0] } } }
+    },
+    "animation.patrol.door_front_right_close": {
+      "loop": false,
+      "animation_length": 0.7,
+      "bones": { "door_fr": { "rotation": { "0.0": [0, 70, 0], "0.7": [0, 0, 0] } } }
+    },
+    "animation.patrol.door_rear_left_open": {
+      "loop": false,
+      "animation_length": 0.7,
+      "bones": { "door_rl": { "rotation": { "0.0": [0, 0, 0], "0.7": [0, -70, 0] } } }
+    },
+    "animation.patrol.door_rear_left_close": {
+      "loop": false,
+      "animation_length": 0.7,
+      "bones": { "door_rl": { "rotation": { "0.0": [0, -70, 0], "0.7": [0, 0, 0] } } }
+    },
+    "animation.patrol.door_rear_right_open": {
+      "loop": false,
+      "animation_length": 0.7,
+      "bones": { "door_rr": { "rotation": { "0.0": [0, 0, 0], "0.7": [0, 70, 0] } } }
+    },
+    "animation.patrol.door_rear_right_close": {
+      "loop": false,
+      "animation_length": 0.7,
+      "bones": { "door_rr": { "rotation": { "0.0": [0, 70, 0], "0.7": [0, 0, 0] } } }
+    },
+    "animation.patrol.hood_open": {
+      "loop": false,
+      "animation_length": 0.8,
+      "bones": { "hood": { "rotation": { "0.0": [0, 0, 0], "0.8": [-60, 0, 0] } } }
+    },
+    "animation.patrol.hood_close": {
+      "loop": false,
+      "animation_length": 0.8,
+      "bones": { "hood": { "rotation": { "0.0": [-60, 0, 0], "0.8": [0, 0, 0] } } }
+    },
+    "animation.patrol.trunk_open": {
+      "loop": false,
+      "animation_length": 0.8,
+      "bones": { "trunk_lid": { "rotation": { "0.0": [0, 0, 0], "0.8": [70, 0, 0] } } }
+    },
+    "animation.patrol.trunk_close": {
+      "loop": false,
+      "animation_length": 0.8,
+      "bones": { "trunk_lid": { "rotation": { "0.0": [70, 0, 0], "0.8": [0, 0, 0] } } }
+    }
+  }
+}

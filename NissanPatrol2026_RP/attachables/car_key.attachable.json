@@ -1,0 +1,18 @@
+{
+  "format_version": "1.16.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "patrol:car_key",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/items/patrol_car_key"
+      },
+      "geometry": {
+        "default": "geometry.item_sprite"
+      },
+      "render_controllers": ["controller.render.item_default"]
+    }
+  }
+}

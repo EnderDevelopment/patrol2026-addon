@@ -1,0 +1,129 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "patrol:nissan_patrol_2026",
+      "is_spawnable": true,
+      "is_summonable": true,
+      "is_experimental": false,
+      "properties": {
+        "patrol:door_front_left": { "type": "int", "default": 0 },
+        "patrol:door_front_right": { "type": "int", "default": 0 },
+        "patrol:door_rear_left": { "type": "int", "default": 0 },
+        "patrol:door_rear_right": { "type": "int", "default": 0 },
+        "patrol:hood": { "type": "int", "default": 0 },
+        "patrol:trunk": { "type": "int", "default": 0 },
+        "patrol:gear": { "type": "string", "default": "P" }
+      },
+      "scripts": {
+        "animate": [
+          "drive_wheels",
+          "shift_up",
+          "shift_down",
+          "door_front_left_open",
+          "door_front_left_close",
+          "door_front_right_open",
+          "door_front_right_close",
+          "door_rear_left_open",
+          "door_rear_left_close",
+          "door_rear_right_open",
+          "door_rear_right_close",
+          "hood_open",
+          "hood_close",
+          "trunk_open",
+          "trunk_close"
+        ]
+      },
+      "animations": {
+        "drive_wheels": "animation.patrol.wheel_rotation",
+        "shift_up": "animation.patrol.shift_up",
+        "shift_down": "animation.patrol.shift_down",
+        "door_front_left_open": "animation.patrol.door_front_left_open",
+        "door_front_left_close": "animation.patrol.door_front_left_close",
+        "door_front_right_open": "animation.patrol.door_front_right_open",
+        "door_front_right_close": "animation.patrol.door_front_right_close",
+        "door_rear_left_open": "animation.patrol.door_rear_left_open",
+        "door_rear_left_close": "animation.patrol.door_rear_left_close",
+        "door_rear_right_open": "animation.patrol.door_rear_right_open",
+        "door_rear_right_close": "animation.patrol.door_rear_right_close",
+        "hood_open": "animation.patrol.hood_open",
+        "hood_close": "animation.patrol.hood_close",
+        "trunk_open": "animation.patrol.trunk_open",
+        "trunk_close": "animation.patrol.trunk_close"
+      }
+    },
+    "component_groups": {},
+    "components": {
+      "minecraft:type_family": {
+        "family": ["patrol", "vehicle", "mob"]
+      },
+      "minecraft:collision_box": {
+        "width": 2.0,
+        "height": 1.9
+      },
+      "minecraft:health": {
+        "value": 100,
+        "max": 100
+      },
+      "minecraft:physics": {},
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": true
+      },
+      "minecraft:knockback_resistance": {
+        "value": 1.0
+      },
+      "minecraft:movement": {
+        "value": 0.45
+      },
+      "minecraft:navigation.walk": {
+        "can_path_over_water": false,
+        "avoid_water": true
+      },
+      "minecraft:jump.static": {},
+      "minecraft:can_power_jump": {},
+      "minecraft:rideable": {
+        "seat_count": 6,
+        "family_types": ["player"],
+        "interact_text": "action.interact.enter_seat",
+        "pull_in_entities": false,
+        "seats": [
+          { "position": [0.0, 0.75, 0.4], "lock_rider_rotation": true },
+          { "position": [-0.55, 0.75, 0.4] },
+          { "position": [0.55, 0.75, 0.4] },
+          { "position": [0.0, 0.75, -0.6] },
+          { "position": [-0.55, 0.75, -0.6] },
+          { "position": [0.55, 0.75, -0.6] }
+        ]
+      },
+      "minecraft:input_ground_controlled": {
+        "max_speed": 2.2
+      },
+      "minecraft:item_controllable": {
+        "control_items": "patrol:car_key"
+      },
+      "minecraft:interact": {
+        "interactions": [
+          {
+            "on_interact": {
+              "filters": { "test": "is_sneak_held", "value": true }
+            },
+            "play_sounds": "hit"
+          }
+        ]
+      },
+      "minecraft:damage_sensor": {
+        "triggers": [
+          {
+            "cause": "all",
+            "deals_damage": "yes"
+          }
+        ]
+      },
+      "minecraft:nameable": {},
+      "minecraft:leashable": {
+        "presets": ["can_be_unleashed_by_player"]
+      }
+    }
+  }
+}
